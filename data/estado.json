@@ -1,5 +1,5 @@
 {
-  "capital": 10374.096173588656,
+  "capital": 10270.554752054019,
   "posiciones": [
     {
       "simbolo": "NQ=F",
@@ -12,19 +12,6 @@
       "take_profit": 27117.94297606624,
       "riesgo_usd": 103.74096173588656,
       "motivo": "Cierre sobre banda superior, RSI 71",
-      "abierta": "2026-12-01 11:28:23"
-    },
-    {
-      "simbolo": "BTC-USD",
-      "nombre": "Bitcoin",
-      "estrategia": "momentum_breakout",
-      "direccion": "long",
-      "entrada": 61230.6015625,
-      "unidades": 0.10558767687634468,
-      "stop": 60249.98124204446,
-      "take_profit": 63191.842203411084,
-      "riesgo_usd": 103.54142153463728,
-      "motivo": "Ruptura del máximo de 20 velas",
       "abierta": "2026-12-01 11:28:23"
     }
   ],
@@ -7188,13 +7175,13 @@
     {
       "fecha": "2026-12-01 11:28:23",
       "equity": 10355.97
+    },
+    {
+      "fecha": "2026-12-02 09:19:35",
+      "equity": 10298.4
     }
   ],
   "eventos": [
-    {
-      "fecha": "2026-08-07 03:18:01",
-      "texto": "CERRADA LONG S&P 500 @ 7732.90 → PnL -91.81 USD (stop loss)"
-    },
     {
       "fecha": "2026-08-07 11:56:30",
       "texto": "ABIERTA SHORT S&P 500 @ 7756.00 (stop 7764.34, TP 7739.31) — Cierre sobre banda superior, RSI 72"
@@ -7990,14 +7977,18 @@
     {
       "fecha": "2026-12-01 11:28:23",
       "texto": "ABIERTA LONG Bitcoin @ 61230.60 (stop 60249.98, TP 63191.84) — Ruptura del máximo de 20 velas"
+    },
+    {
+      "fecha": "2026-12-02 09:19:35",
+      "texto": "CERRADA LONG Bitcoin @ 60249.98 → PnL -103.54 USD (stop loss)"
     }
   ],
   "precios": {
-    "ES=F": 7400.75,
-    "NQ=F": 27363.0,
-    "BTC-USD": 61247.87890625,
-    "GC=F": 3689.300048828125,
-    "CL=F": 83.38999938964844
+    "ES=F": 7399.0,
+    "NQ=F": 27311.5,
+    "BTC-USD": 59896.03125,
+    "GC=F": 3651.10009765625,
+    "CL=F": 86.83000183105469
   },
-  "actualizado": "2026-12-01 11:28:23"
+  "actualizado": "2026-12-02 09:19:35"
 }
