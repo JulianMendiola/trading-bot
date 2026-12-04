@@ -1,20 +1,6 @@
 {
-  "capital": 10270.554752054019,
-  "posiciones": [
-    {
-      "simbolo": "NQ=F",
-      "nombre": "Nasdaq",
-      "estrategia": "mean_reversion",
-      "direccion": "short",
-      "entrada": 27341.5,
-      "unidades": 0.9280939592989433,
-      "stop": 27453.27851196688,
-      "take_profit": 27117.94297606624,
-      "riesgo_usd": 103.74096173588656,
-      "motivo": "Cierre sobre banda superior, RSI 71",
-      "abierta": "2026-12-01 11:28:23"
-    }
-  ],
+  "capital": 10478.036675525791,
+  "posiciones": [],
   "historial_equity": [
     {
       "fecha": "2026-06-10 16:54:48",
@@ -7183,13 +7169,13 @@
     {
       "fecha": "2026-12-03 11:53:48",
       "equity": 10429.26
+    },
+    {
+      "fecha": "2026-12-04 07:29:55",
+      "equity": 10478.04
     }
   ],
   "eventos": [
-    {
-      "fecha": "2026-08-07 11:56:30",
-      "texto": "ABIERTA SHORT S&P 500 @ 7756.00 (stop 7764.34, TP 7739.31) — Cierre sobre banda superior, RSI 72"
-    },
     {
       "fecha": "2026-08-07 13:03:54",
       "texto": "CERRADA SHORT S&P 500 @ 7764.34 → PnL -91.88 USD (stop loss)"
@@ -7985,14 +7971,18 @@
     {
       "fecha": "2026-12-02 09:19:35",
       "texto": "CERRADA LONG Bitcoin @ 60249.98 → PnL -103.54 USD (stop loss)"
+    },
+    {
+      "fecha": "2026-12-04 07:29:54",
+      "texto": "CERRADA SHORT Nasdaq @ 27117.94 → PnL +207.48 USD (take profit)"
     }
   ],
   "precios": {
-    "ES=F": 7347.25,
-    "NQ=F": 27170.5,
-    "BTC-USD": 52693.05078125,
-    "GC=F": 3756.699951171875,
-    "CL=F": 85.37999725341797
+    "ES=F": 7341.0,
+    "NQ=F": 27058.25,
+    "BTC-USD": 51303.69921875,
+    "GC=F": 3663.699951171875,
+    "CL=F": 83.7699966430664
   },
-  "actualizado": "2026-12-03 11:53:48"
+  "actualizado": "2026-12-04 07:29:55"
 }
