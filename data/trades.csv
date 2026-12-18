@@ -151,3 +151,4 @@ abierta,cerrada,simbolo,nombre,estrategia,direccion,entrada,salida,unidades,pnl_
 2026-12-01 11:28:23,2026-12-04 07:29:54,NQ=F,Nasdaq,mean_reversion,short,27341.5000,27117.9430,0.928094,207.48,take profit
 2026-12-04 23:25:42,2026-12-07 10:13:56,BTC-USD,Bitcoin,momentum_breakout,short,45960.5508,48545.5988,0.040533,-104.78,stop loss
 2026-12-10 09:22:16,2026-12-16 09:25:14,BTC-USD,Bitcoin,momentum_breakout,short,47605.2891,45132.5331,0.083900,207.47,take profit
+2026-12-18 14:40:08,2026-12-18 19:16:33,BTC-USD,Bitcoin,momentum_breakout,short,44052.9102,44934.4269,0.120029,-105.81,stop loss
