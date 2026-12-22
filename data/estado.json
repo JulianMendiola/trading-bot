@@ -1,20 +1,6 @@
 {
-  "capital": 10370.16507839052,
-  "posiciones": [
-    {
-      "simbolo": "CL=F",
-      "nombre": "Petróleo",
-      "estrategia": "trend_following",
-      "direccion": "long",
-      "entrada": 81.30000305175781,
-      "unidades": 64.59725863686657,
-      "stop": 79.67852998491946,
-      "take_profit": 84.54294918543451,
-      "riesgo_usd": 104.74271507126994,
-      "motivo": "EMA20 cruzó sobre EMA50",
-      "abierta": "2026-12-21 07:42:59"
-    }
-  ],
+  "capital": 10579.650508533061,
+  "posiciones": [],
   "historial_equity": [
     {
       "fecha": "2026-06-10 16:54:48",
@@ -7399,13 +7385,13 @@
     {
       "fecha": "2026-12-22 11:43:49",
       "equity": 10463.83
+    },
+    {
+      "fecha": "2026-12-22 18:18:40",
+      "equity": 10579.65
     }
   ],
   "eventos": [
-    {
-      "fecha": "2026-08-09 23:05:12",
-      "texto": "CERRADA LONG Bitcoin @ 65003.15 → PnL -87.95 USD (stop loss)"
-    },
     {
       "fecha": "2026-08-10 05:06:56",
       "texto": "CERRADA SHORT Nasdaq @ 29895.78 → PnL -90.96 USD (stop loss)"
@@ -8201,14 +8187,18 @@
     {
       "fecha": "2026-12-21 17:15:06",
       "texto": "CERRADA LONG Bitcoin @ 44958.44 → PnL -104.75 USD (stop loss)"
+    },
+    {
+      "fecha": "2026-12-22 18:18:40",
+      "texto": "CERRADA LONG Petróleo @ 84.54 → PnL +209.49 USD (take profit)"
     }
   ],
   "precios": {
-    "ES=F": 7389.5,
-    "NQ=F": 27847.25,
-    "BTC-USD": 45428.51171875,
-    "GC=F": 3605.199951171875,
-    "CL=F": 82.75
+    "ES=F": 7361.0,
+    "NQ=F": 27660.5,
+    "BTC-USD": 44983.171875,
+    "GC=F": 3603.699951171875,
+    "CL=F": 84.27999877929688
   },
-  "actualizado": "2026-12-22 11:43:49"
+  "actualizado": "2026-12-22 18:18:40"
 }
