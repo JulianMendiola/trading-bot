@@ -154,3 +154,4 @@ abierta,cerrada,simbolo,nombre,estrategia,direccion,entrada,salida,unidades,pnl_
 2026-12-18 14:40:08,2026-12-18 19:16:33,BTC-USD,Bitcoin,momentum_breakout,short,44052.9102,44934.4269,0.120029,-105.81,stop loss
 2026-12-18 22:58:05,2026-12-21 17:15:06,BTC-USD,Bitcoin,momentum_breakout,long,45998.7109,44958.4431,0.100694,-104.75,stop loss
 2026-12-21 07:42:59,2026-12-22 18:18:40,CL=F,Petróleo,trend_following,long,81.3000,84.5429,64.597259,209.49,take profit
+2026-12-22 23:26:43,2026-12-23 03:30:35,BTC-USD,Bitcoin,momentum_breakout,long,48701.7891,47486.2384,0.087036,-105.80,stop loss
