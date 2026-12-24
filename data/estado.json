@@ -1,6 +1,20 @@
 {
   "capital": 10473.85400344773,
-  "posiciones": [],
+  "posiciones": [
+    {
+      "simbolo": "BTC-USD",
+      "nombre": "Bitcoin",
+      "estrategia": "momentum_breakout",
+      "direccion": "long",
+      "entrada": 48038.55859375,
+      "unidades": 0.13966923121408492,
+      "stop": 47288.654415685654,
+      "take_profit": 49538.36694987869,
+      "riesgo_usd": 104.7385400344773,
+      "motivo": "Ruptura del máximo de 20 velas",
+      "abierta": "2026-12-24 09:25:58"
+    }
+  ],
   "historial_equity": [
     {
       "fecha": "2026-06-10 16:54:48",
@@ -7413,13 +7427,13 @@
     {
       "fecha": "2026-12-24 02:42:50",
       "equity": 10473.85
+    },
+    {
+      "fecha": "2026-12-24 09:25:58",
+      "equity": 10486.43
     }
   ],
   "eventos": [
-    {
-      "fecha": "2026-08-10 14:35:16",
-      "texto": "ABIERTA SHORT Bitcoin @ 64494.73 (stop 64935.20, TP 63613.79) — Ruptura del mínimo de 20 velas"
-    },
     {
       "fecha": "2026-08-11 15:58:51",
       "texto": "CERRADA LONG Nasdaq @ 29702.34 → PnL -86.48 USD (stop loss)"
@@ -8215,14 +8229,18 @@
     {
       "fecha": "2026-12-23 03:30:35",
       "texto": "CERRADA LONG Bitcoin @ 47486.24 → PnL -105.80 USD (stop loss)"
+    },
+    {
+      "fecha": "2026-12-24 09:25:58",
+      "texto": "ABIERTA LONG Bitcoin @ 48038.56 (stop 47288.65, TP 49538.37) — Ruptura del máximo de 20 velas"
     }
   ],
   "precios": {
-    "ES=F": 7444.25,
-    "NQ=F": 28109.25,
-    "BTC-USD": 47094.08984375,
-    "GC=F": 3638.89990234375,
-    "CL=F": 81.29000091552734
+    "ES=F": 7454.75,
+    "NQ=F": 28152.0,
+    "BTC-USD": 48128.578125,
+    "GC=F": 3657.5,
+    "CL=F": 80.83999633789062
   },
-  "actualizado": "2026-12-24 02:42:50"
+  "actualizado": "2026-12-24 09:25:58"
 }
