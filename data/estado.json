@@ -13,6 +13,19 @@
       "riesgo_usd": 106.83331083516686,
       "motivo": "Ruptura del mínimo de 20 velas",
       "abierta": "2026-12-28 03:11:04"
+    },
+    {
+      "simbolo": "CL=F",
+      "nombre": "Petróleo",
+      "estrategia": "trend_following",
+      "direccion": "short",
+      "entrada": 80.26000213623047,
+      "unidades": 55.51842205306332,
+      "stop": 82.18792079806099,
+      "take_profit": 76.40416481256943,
+      "riesgo_usd": 107.03500195148386,
+      "motivo": "EMA20 cruzó bajo EMA50",
+      "abierta": "2026-12-29 12:30:37"
     }
   ],
   "historial_equity": [
@@ -7511,13 +7524,13 @@
     {
       "fecha": "2026-12-29 04:00:58",
       "equity": 10599.09
+    },
+    {
+      "fecha": "2026-12-29 12:30:37",
+      "equity": 10718.49
     }
   ],
   "eventos": [
-    {
-      "fecha": "2026-08-11 19:18:51",
-      "texto": "ABIERTA SHORT Bitcoin @ 63305.79 (stop 63777.97, TP 62361.43) — Ruptura del mínimo de 20 velas"
-    },
     {
       "fecha": "2026-08-12 02:33:43",
       "texto": "CERRADA SHORT Bitcoin @ 63777.97 → PnL -87.35 USD (stop loss)"
@@ -8313,14 +8326,18 @@
     {
       "fecha": "2026-12-28 03:11:04",
       "texto": "ABIERTA SHORT Bitcoin @ 48468.09 (stop 49226.12, TP 46952.02) — Ruptura del mínimo de 20 velas"
+    },
+    {
+      "fecha": "2026-12-29 12:30:37",
+      "texto": "ABIERTA SHORT Petróleo @ 80.26 (stop 82.19, TP 76.40) — EMA20 cruzó bajo EMA50"
     }
   ],
   "precios": {
-    "ES=F": 7480.75,
-    "NQ=F": 28228.5,
-    "BTC-USD": 49065.80078125,
-    "GC=F": 3625.0,
-    "CL=F": 80.80999755859375
+    "ES=F": 7469.5,
+    "NQ=F": 28085.25,
+    "BTC-USD": 48324.98046875,
+    "GC=F": 3602.800048828125,
+    "CL=F": 79.98999786376953
   },
-  "actualizado": "2026-12-29 04:00:58"
+  "actualizado": "2026-12-29 12:30:37"
 }
