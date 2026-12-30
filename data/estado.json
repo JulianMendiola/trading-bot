@@ -1,5 +1,5 @@
 {
-  "capital": 10683.331083516685,
+  "capital": 10897.401087419652,
   "posiciones": [
     {
       "simbolo": "BTC-USD",
@@ -13,19 +13,6 @@
       "riesgo_usd": 106.83331083516686,
       "motivo": "Ruptura del mínimo de 20 velas",
       "abierta": "2026-12-28 03:11:04"
-    },
-    {
-      "simbolo": "CL=F",
-      "nombre": "Petróleo",
-      "estrategia": "trend_following",
-      "direccion": "short",
-      "entrada": 80.26000213623047,
-      "unidades": 55.51842205306332,
-      "stop": 82.18792079806099,
-      "take_profit": 76.40416481256943,
-      "riesgo_usd": 107.03500195148386,
-      "motivo": "EMA20 cruzó bajo EMA50",
-      "abierta": "2026-12-29 12:30:37"
     }
   ],
   "historial_equity": [
@@ -7544,13 +7531,13 @@
     {
       "fecha": "2026-12-30 16:26:19",
       "equity": 10835.1
+    },
+    {
+      "fecha": "2026-12-30 22:19:08",
+      "equity": 10722.64
     }
   ],
   "eventos": [
-    {
-      "fecha": "2026-08-12 02:33:43",
-      "texto": "CERRADA SHORT Bitcoin @ 63777.97 → PnL -87.35 USD (stop loss)"
-    },
     {
       "fecha": "2026-08-12 08:46:45",
       "texto": "ABIERTA SHORT Nasdaq @ 29786.00 (stop 29831.09, TP 29695.82) — Cierre sobre banda superior, RSI 76"
@@ -8346,12 +8333,16 @@
     {
       "fecha": "2026-12-29 12:30:37",
       "texto": "ABIERTA SHORT Petróleo @ 80.26 (stop 82.19, TP 76.40) — EMA20 cruzó bajo EMA50"
+    },
+    {
+      "fecha": "2026-12-30 22:19:08",
+      "texto": "CERRADA SHORT Petróleo @ 76.40 → PnL +214.07 USD (take profit)"
     }
   ],
   "precios": {
-    "BTC-USD": 48754.19921875,
-    "GC=F": 3543.699951171875,
-    "CL=F": 76.80000305175781
+    "BTC-USD": 49708.12890625,
+    "GC=F": 3537.0,
+    "CL=F": 77.43000030517578
   },
-  "actualizado": "2026-12-30 16:26:19"
+  "actualizado": "2026-12-30 22:19:08"
 }
