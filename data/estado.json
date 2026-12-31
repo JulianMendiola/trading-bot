@@ -1,20 +1,6 @@
 {
-  "capital": 10897.401087419652,
-  "posiciones": [
-    {
-      "simbolo": "BTC-USD",
-      "nombre": "Bitcoin",
-      "estrategia": "momentum_breakout",
-      "direccion": "short",
-      "entrada": 48468.08984375,
-      "unidades": 0.14093494316289112,
-      "stop": 49226.12265263041,
-      "take_profit": 46952.02422598919,
-      "riesgo_usd": 106.83331083516686,
-      "motivo": "Ruptura del mínimo de 20 velas",
-      "abierta": "2026-12-28 03:11:04"
-    }
-  ],
+  "capital": 10790.567776584485,
+  "posiciones": [],
   "historial_equity": [
     {
       "fecha": "2026-06-10 16:54:48",
@@ -7535,13 +7521,13 @@
     {
       "fecha": "2026-12-30 22:19:08",
       "equity": 10722.64
+    },
+    {
+      "fecha": "2026-12-31 02:54:32",
+      "equity": 10790.57
     }
   ],
   "eventos": [
-    {
-      "fecha": "2026-08-12 08:46:45",
-      "texto": "ABIERTA SHORT Nasdaq @ 29786.00 (stop 29831.09, TP 29695.82) — Cierre sobre banda superior, RSI 76"
-    },
     {
       "fecha": "2026-08-12 10:00:24",
       "texto": "SEÑAL OMITIDA SHORT S&P 500: correlación alta con NQ=F (corr 0.91)"
@@ -8337,12 +8323,16 @@
     {
       "fecha": "2026-12-30 22:19:08",
       "texto": "CERRADA SHORT Petróleo @ 76.40 → PnL +214.07 USD (take profit)"
+    },
+    {
+      "fecha": "2026-12-31 02:54:32",
+      "texto": "CERRADA SHORT Bitcoin @ 49226.12 → PnL -106.83 USD (stop loss)"
     }
   ],
   "precios": {
-    "BTC-USD": 49708.12890625,
-    "GC=F": 3537.0,
-    "CL=F": 77.43000030517578
+    "BTC-USD": 51041.62109375,
+    "GC=F": 3541.699951171875,
+    "CL=F": 78.48999786376953
   },
-  "actualizado": "2026-12-30 22:19:08"
+  "actualizado": "2026-12-31 02:54:32"
 }
